@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Fredoka One', cursive;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  min-height: 100vh;
+}
+
+.app {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.app-header {
+  margin-bottom: 2rem;
+}
+
+.header-img {
+  width: 180px;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.15));
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.title {
+  font-size: 2.8rem;
+  color: #ff6f61;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.card {
+  background: #ffffffee;
+  border-radius: 25px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.form-card {
+  flex: 1 1 400px;
+}
+
+.table-card {
+  flex: 2 1 600px;
+}
+
+/* form styling */
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+input {
+  padding: 0.75rem 1rem;
+  border: 2px solid #ffb3ba;
+  border-radius: 15px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #ff6f61;
+}
+
+button {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 15px;
+  background: #ff6f61;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ff4a3d;
+}
+
+/* table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th {
+  background: #ffb3ba;
+  color: white;
+  padding: 0.75rem;
+}
+
+td {
+  padding: 0.5rem;
+  background: #fff6f6;
+}
+
+tr:nth-child(even) td {
+  background: #ffecec;
+}
